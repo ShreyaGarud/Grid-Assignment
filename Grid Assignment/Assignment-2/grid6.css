@@ -1,0 +1,110 @@
+body{
+    background-color: rgb(189, 182, 182);
+}
+.maincontainer{
+    width: 430px;
+    display: grid;
+    gap: 15px;
+    margin-left: 430px;
+    margin-top: 30px;
+}
+
+.maincontainer div{
+    transition: transform 0.4s;
+}
+
+.maincontainer div:hover{
+    transform: scale(1.1);
+}
+.pic1{
+    grid-row-start: 1;
+    grid-row-end: 2;
+    grid-column-start: 1;
+    grid-column-end: 2;
+    width: 200px;
+    height: 200px;
+    background-image: url(./assets/pic1.jpeg);
+    background-size: cover;
+}
+.pic2{
+    grid-row-start: 1;
+    grid-row-end: 2;
+    grid-column-start: 2;
+    grid-column-end: 3;
+    width: 200px;
+    height: 200px;
+    background-image: url(./assets/pic2.jpeg);
+    background-size: cover;
+}
+.pic3{
+    grid-row-start: 1;
+    grid-row-end: 2;
+    grid-column-start: 3;
+    grid-column-end: 4;
+    width: 200px;
+    height: 200px;
+    background-image: url(./assets/pic3.webp);
+    background-size: cover;
+}
+.pic4{
+    grid-row-start: 2;
+    grid-row-end: 3;
+    grid-column-start: 1;
+    grid-column-end: 2;
+    width: 200px;
+    height: 200px;
+    background-image: url(./assets/pic4.jpeg);
+    background-size: cover;
+}
+.pic5{
+    grid-row-start: 2;
+    grid-row-end: 3;
+    grid-column-start: 2;
+    grid-column-end: 3;
+    width: 200px;
+    height: 200px;
+    background-image: url(./assets/pic5.jpeg);
+    background-size: cover;
+}
+.pic6{
+    grid-row-start: 2;
+    grid-row-end: 3;
+    grid-column-start: 3;
+    grid-column-end: 4;
+    width: 200px;
+    height: 200px;
+    background-image: url(./assets/pic6.jpeg);
+    background-size: cover;
+}
+.pic7{
+    grid-row-start: 3;
+    grid-row-end: 4;
+    grid-column-start: 1;
+    grid-column-end: 2;
+    width: 200px;
+    height: 200px;
+    background-image: url(./assets/pic7.jpeg);
+    background-size: cover;
+}
+.pic8{
+    grid-row-start: 3;
+    grid-row-end: 4;
+    grid-column-start: 2;
+    grid-column-end: 3;
+    width: 200px;
+    height: 200px;
+    background-image: url(./assets/pic8.jpeg);
+    background-size: cover;
+}
+.pic9{
+    grid-row-start: 3;
+    grid-row-end: 4;
+    grid-column-start: 3;
+    grid-column-end: 4;
+    width: 200px;
+    height: 200px;
+    background-image: url(./assets/pic9.jpeg);
+    background-size: cover;
+}
+
+

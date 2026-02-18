@@ -1,0 +1,51 @@
+.basic {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 10px;
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  background: orange;
+}
+.box2{
+    width: 100px;
+    height: 100px;
+    background: rgb(204, 78, 78);
+}
+.box3{
+    width: 100px;
+    height: 100px;
+    background: rgb(210, 107, 135);
+}
+.box4{
+    width: 100px;
+    height: 100px;
+    background: rgb(89, 21, 111);
+}
+.box5{
+    width: 100px;
+    height: 100px;
+    background: rgb(58, 24, 160);
+}
+.box6{
+    width: 100px;
+    height: 100px;
+    background: rgb(23, 106, 144);
+}
+.box7{
+    width: 100px;
+    height: 100px;
+    background: rgb(27, 195, 94);
+}
+.box8{
+    width: 100px;
+    height: 100px;
+    background: rgb(124, 161, 23); 
+}
+.box9{
+    width: 100px;
+    height: 100px;
+    background: rgb(218, 240, 19);
+}

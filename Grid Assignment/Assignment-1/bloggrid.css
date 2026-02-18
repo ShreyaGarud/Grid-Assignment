@@ -1,0 +1,15 @@
+.container {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "sidebar main"
+    "footer footer";
+  grid-template-columns: 1fr 3fr;
+  gap: 10px;
+  height: 700px;
+}
+
+header { grid-area: header; background: rgb(43, 180, 226); padding: 20px; }
+aside { grid-area: sidebar; background: rgb(73, 221, 73); padding: 20px; }
+main { grid-area: main; background: rgb(237, 73, 73); padding: 20px; }
+footer { grid-area: footer; background: rgb(193, 222, 29); padding: 20px; }

@@ -1,0 +1,111 @@
+body{
+    background-color: rgb(233, 233, 27);
+}
+.maincontainer{
+    display: grid;
+    width: 430px;
+    gap: 15px;
+    margin-left: 420px;
+    margin-top: 30px;
+}
+.cow{
+    grid-row-start: 1;
+    grid-row-end: 2;
+    grid-column-start: 1;
+    grid-column-end: 2;
+    height: 200px;
+    width: 220px;
+                background-image: url("assets/cows.jpg");
+                background-size: cover;
+                border-radius: 50%;
+}
+.dog{
+     grid-row-start: 2;
+            grid-row-end: 3;
+            grid-column-start: 1;
+            grid-column-end: 2;
+            height: 200px;
+            width: 220px;
+            background-image: url("assets/dog.jpeg");
+            background-size: cover;
+            border-radius: 50%;
+}
+.elephant{
+   grid-row-start: 1;
+            grid-row-end: 2;
+            grid-column-start: 2;
+            grid-column-end: 3;
+            height: 200px;
+            width: 220px;
+            background-image: url("assets/elephant.jpeg");
+            background-size: cover;
+            border-radius: 50%;
+}
+.monkey{
+    grid-row-start: 1;
+            grid-row-end: 2;
+            grid-column-start: 3;
+            grid-column-end: 4;
+            height: 200px;
+            width: 220px;
+            background-image: url("assets/monkey.jpeg");
+            background-size: cover;
+            border-radius: 50%;
+}
+.panda{
+      grid-row-start: 2;
+            grid-row-end: 3;
+            grid-column-start: 2;
+            grid-column-end: 3;
+            height: 200px;
+            width: 220px;
+            background-image: url("assets/panda.jpg");
+            background-size: cover;
+            border-radius: 50%;
+}
+.zebra{
+      grid-row-start: 2;
+            grid-row-end: 3;
+            grid-column-start: 3;
+            grid-column-end: 4;
+            height: 200px;
+            width: 220px;
+            background-image: url("assets/zebra.jpeg");
+            background-size: cover;
+            border-radius: 50%;
+}
+.foxjackal {
+            grid-row-start: 3;
+            grid-row-end: 4;
+            grid-column-start: 1;
+            grid-column-end: 2;
+            height: 200px;
+            width: 220px;
+            background-image: url("assets/foxjackal.jpg");
+            background-size: cover;
+            border-radius: 50%;
+}
+.water {
+            grid-row-start: 3;
+            grid-row-end: 4;
+            grid-column-start: 2;
+            grid-column-end: 3;
+            height: 200px;
+            width: 220px;
+            background-image: url("assets/water.jpg");
+            background-size: cover;
+            border-radius: 50%;
+}
+ .wolverine {
+            grid-row-start: 3;
+            grid-row-end: 4;
+            grid-column-start: 3;
+            grid-column-end: 4;
+            height: 200px;
+            width: 220px;
+            background-image: url("assets/wolverine.jpg");
+            background-size: cover;
+            border-radius: 50%;
+        }
+
+

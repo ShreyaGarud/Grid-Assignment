@@ -1,0 +1,105 @@
+.maincontainer{
+    width: 430px;
+    display: grid;
+    gap: 15px;
+    margin-left: 430px;
+    margin-top: 30px;
+}
+.winter{
+    grid-row-start: 1;
+    grid-row-end: 2;
+    grid-column-start: 1;
+    grid-column-end: 2;
+    width: 250px;
+    height: 250px;
+    background-image: url(./assets/winter.jpeg);
+    background-size: cover;
+}
+.winter span{
+    color: white;
+    padding: 15px;
+}
+.city{
+    grid-row-start: 1;
+    grid-row-end: 2;
+    grid-column-start: 2;
+    grid-column-end:4;
+    width: 520px;
+    height: 250px;
+    background-image: url(./assets/city.jpeg);
+    background-size: cover;
+}
+.city span{
+    color: white;
+    padding: 15px;
+}
+.ocean{
+    grid-row-start: 2;
+    grid-row-end: 3;
+    grid-column-start: 1;
+    grid-column-end: 3;
+    width: 520px;
+    height: 250px;
+    background-image: url(./assets/ocean.jpeg);
+    background-size: cover;
+}
+.ocean span{
+    color: white;
+    padding: 15px;
+}
+.myroom{
+    grid-row-start: 2;
+    grid-row-end: 3;
+    grid-column-start: 3;
+    grid-column-end: 4;
+    width: 250px;
+    height: 250px;
+    background-image: url(./assets/myroom.jpeg);
+    background-size: cover;
+}
+.myroom span{
+    color: white;
+    padding: 15px;
+}
+.horizon{
+    grid-row-start: 3;
+    grid-row-end: 4;
+    grid-column-start: 1;
+    grid-column-end: 2;
+    width: 250px;
+    height: 60px;
+    background-image: url(./assets/horizon.jpeg);
+    background-size: cover;
+}
+.horizon span{
+    color: white;
+    padding: 15px;
+}
+.water{
+    grid-row-start: 3;
+    grid-row-end: 4;
+    grid-column-start: 2;
+    grid-column-end: 3;
+    width: 250px;
+    height: 60px;
+    background-image: url(./assets/water.jpeg);
+    background-size: cover;
+}
+.water span{
+    color: white;
+    padding: 15px;
+}
+.wallbox{
+    grid-row-start: 3;
+    grid-row-end: 4;
+    grid-column-start: 3;
+    grid-column-end: 4;
+    width: 250px;
+    height: 60px;
+    background-image: url(./assets/wallbox.jpeg);
+    background-size: cover;
+}
+.wallbox span{
+    color: white;
+    padding: 15px;
+}
